@@ -68,9 +68,6 @@ app/src/main/java/com/example/demo/
 - `GET /search/movie` - Search movies
 - `GET /movie/{movie_id}` - Movie details
 
-## Screenshots
-
-*Add screenshots here*
 
 ## Notes
 
